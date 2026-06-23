@@ -1,0 +1,71 @@
+2024-06-24 18:08:06,499 p=3444395 u=upszot n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2024-06-24 18:08:06,598 p=3444395 u=upszot n=ansible | PLAY [all] **********************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:06,609 p=3444395 u=upszot n=ansible | TASK [Gathering Facts] **********************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,746 p=3444395 u=upszot n=ansible | ok: [localhost]
+2024-06-24 18:08:07,775 p=3444395 u=upszot n=ansible | TASK [include_role : 2do_parcial] ***********************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,805 p=3444395 u=upszot n=ansible | TASK [2do_parcial : debug] ******************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,817 p=3444395 u=upszot n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2024-06-24 18:08:07,836 p=3444395 u=upszot n=ansible | TASK [Otra tarea] ***************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,851 p=3444395 u=upszot n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2024-06-24 18:08:07,885 p=3444395 u=upszot n=ansible | PLAY RECAP **********************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,885 p=3444395 u=upszot n=ansible | localhost                  : ok=3    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-23 08:54:16,686 p=32114 u=LucasJF n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found
+localhost was 127.0.0.1
+
+2026-06-23 08:54:16,984 p=32114 u=LucasJF n=ansible | PLAY [all] *********************************************************************
+2026-06-23 08:54:17,008 p=32114 u=LucasJF n=ansible | TASK [Gathering Facts] *********************************************************
+2026-06-23 08:54:19,120 p=32114 u=LucasJF n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-23 08:54:19,120 p=32114 u=LucasJF n=ansible | ok: [localhost]
+2026-06-23 08:54:19,130 p=32114 u=LucasJF n=ansible | TASK [include_role : 2do_parcial] **********************************************
+2026-06-23 08:54:19,170 p=32114 u=LucasJF n=ansible | included: 2do_parcial for localhost
+2026-06-23 08:54:19,176 p=32114 u=LucasJF n=ansible | TASK [2do_parcial : Crear estructura de directorios] ***************************
+2026-06-23 08:54:19,590 p=32114 u=LucasJF n=ansible | changed: [localhost] => (item=alumno)
+2026-06-23 08:54:19,840 p=32114 u=LucasJF n=ansible | changed: [localhost] => (item=equipo)
+2026-06-23 08:54:19,853 p=32114 u=LucasJF n=ansible | TASK [2do_parcial : Generar datos_alumno.txt] **********************************
+2026-06-23 08:54:20,551 p=32114 u=LucasJF n=ansible | changed: [localhost]
+2026-06-23 08:54:20,558 p=32114 u=LucasJF n=ansible | TASK [2do_parcial : Generar datos_equipo.txt] **********************************
+2026-06-23 08:54:21,050 p=32114 u=LucasJF n=ansible | changed: [localhost]
+2026-06-23 08:54:21,058 p=32114 u=LucasJF n=ansible | TASK [2do_parcial : Configurar sudoers para 2PSupervisores] ********************
+2026-06-23 08:54:21,464 p=32114 u=LucasJF n=ansible | An exception occurred during task execution. To see the full traceback, use -vvv. The error was: PermissionError: [Errno 13] Permission denied: b'/home/LucasJF/.ansible/tmp/ansible-tmp-1782204861.082097-32335-130329597602753/tmp8os8bc4d' -> b'/etc/sudoers.d/2PSupervisores'
+2026-06-23 08:54:21,465 p=32114 u=LucasJF n=ansible | fatal: [localhost]: FAILED! => {"changed": false, "msg": "The destination directory (/etc/sudoers.d) is not writable by the current user. Error was: [Errno 13] Permission denied: b'/etc/sudoers.d/.ansible_tmp6_z427lv2PSupervisores'"}
+2026-06-23 08:54:21,466 p=32114 u=LucasJF n=ansible | PLAY RECAP *********************************************************************
+2026-06-23 08:54:21,467 p=32114 u=LucasJF n=ansible | localhost                  : ok=5    changed=3    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-06-23 08:56:42,705 p=32449 u=LucasJF n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found
+localhost was 127.0.0.1
+
+2026-06-23 08:56:42,824 p=32449 u=LucasJF n=ansible | PLAY [all] *********************************************************************
+2026-06-23 08:56:42,834 p=32449 u=LucasJF n=ansible | TASK [Gathering Facts] *********************************************************
+2026-06-23 08:56:44,125 p=32449 u=LucasJF n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-23 08:56:44,125 p=32449 u=LucasJF n=ansible | ok: [localhost]
+2026-06-23 08:56:44,131 p=32449 u=LucasJF n=ansible | TASK [include_role : 2do_parcial] **********************************************
+2026-06-23 08:56:44,154 p=32449 u=LucasJF n=ansible | included: 2do_parcial for localhost
+2026-06-23 08:56:44,160 p=32449 u=LucasJF n=ansible | TASK [2do_parcial : Crear estructura de directorios] ***************************
+2026-06-23 08:56:44,506 p=32449 u=LucasJF n=ansible | changed: [localhost] => (item=alumno)
+2026-06-23 08:56:44,773 p=32449 u=LucasJF n=ansible | changed: [localhost] => (item=equipo)
+2026-06-23 08:56:44,781 p=32449 u=LucasJF n=ansible | TASK [2do_parcial : Generar datos_alumno.txt] **********************************
+2026-06-23 08:56:45,432 p=32449 u=LucasJF n=ansible | ok: [localhost]
+2026-06-23 08:56:45,439 p=32449 u=LucasJF n=ansible | TASK [2do_parcial : Generar datos_equipo.txt] **********************************
+2026-06-23 08:56:45,907 p=32449 u=LucasJF n=ansible | ok: [localhost]
+2026-06-23 08:56:45,913 p=32449 u=LucasJF n=ansible | TASK [2do_parcial : Configurar sudoers para 2PSupervisores] ********************
+2026-06-23 08:56:46,384 p=32449 u=LucasJF n=ansible | changed: [localhost]
+2026-06-23 08:56:46,406 p=32449 u=LucasJF n=ansible | TASK [Otra tarea] **************************************************************
+2026-06-23 08:56:46,436 p=32449 u=LucasJF n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-23 08:56:46,438 p=32449 u=LucasJF n=ansible | PLAY RECAP *********************************************************************
+2026-06-23 08:56:46,440 p=32449 u=LucasJF n=ansible | localhost                  : ok=7    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   

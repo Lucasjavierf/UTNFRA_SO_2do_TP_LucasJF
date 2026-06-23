@@ -1,0 +1,28 @@
+---
+# tasks file for 2do_parcial
+- name: "Crear estructura de directorios"
+  file:
+    path: "/tmp/2do_parcial/{{ item }}"
+    state: directory
+    mode: '0775'
+    recurse: yes
+  with_items:
+    - "alumno"
+    - "equipo"
+
+- name: "Generar datos_alumno.txt"
+  template:
+    src: datos_alumno.j2
+    dest: /tmp/2do_parcial/alumno/datos_alumno.txt
+
+- name: "Generar datos_equipo.txt"
+  template:
+    src: datos_equipo.j2
+    dest: /tmp/2do_parcial/equipo/datos_equipo.txt
+
+- name: "Configurar sudoers para 2PSupervisores"
+  become: yes
+  lineinfile:
+    path: /etc/sudoers.d/2PSupervisores
+    line: "%2PSupervisores ALL=(ALL) NOPASSWD: ALL"
+    create: yes
